@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "PixelXp",
+    "description": "PixelXp - Başarımlarla uyumlu XP şişesi",
+    "uuid": "a12c6f31-8e42-4a91-b5d3-719c2e84f601",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b23d7f42-9f53-4ba2-a6e4-82ad3f95a712",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "product_type": "addon"
+  }
+}

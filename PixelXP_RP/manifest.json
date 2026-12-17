@@ -1,0 +1,42 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "PixelXp",
+    "description": "PixelXp kaynak paketi",
+    "uuid": "c34e8053-a064-4cb3-b7f5-93be40a6b823",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "d45f9164-b175-4dc4-c806-a4cf51b7c934",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "product_type": "addon"
+  },
+  "dependencies": [
+    {
+      "uuid": "a12c6f31-8e42-4a91-b5d3-719c2e84f601",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

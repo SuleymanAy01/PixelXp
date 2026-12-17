@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "PixelXp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "pixelxp_empty_xp_bottle": {
+      "textures": "textures/items/pixelxp_empty_xp_bottle"
+    }
+  }
+}
